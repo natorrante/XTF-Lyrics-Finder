@@ -1,0 +1,36 @@
+.error-alert {
+    display: flex;
+    align-items: center;
+    gap: 1.25rem;
+    background: rgba(239, 68, 68, 0.1);
+    border: 1px solid rgba(239, 68, 68, 0.2);
+    border-radius: 12px;
+    padding: 1.25rem;
+    margin-bottom: 2rem;
+    color: var(--text-primary);
+}
+
+.error-alert.offline {
+    background: rgba(160, 160, 160, 0.1);
+    border: 1px solid rgba(160, 160, 160, 0.2);
+}
+
+.error-icon {
+    color: var(--danger);
+    display: flex;
+}
+
+.offline .error-icon {
+    color: var(--text-secondary);
+}
+
+.error-title {
+    font-size: 1.1rem;
+    font-weight: 700;
+    margin-bottom: 0.25rem;
+}
+
+.error-message {
+    color: var(--text-secondary);
+    font-size: 0.9rem;
+}

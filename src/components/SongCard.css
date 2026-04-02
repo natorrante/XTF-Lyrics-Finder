@@ -1,0 +1,73 @@
+.song-card {
+    margin-bottom: 1.25rem;
+    display: flex;
+    flex-direction: column;
+    gap: 1.5rem;
+}
+
+.song-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: flex-start;
+}
+
+.song-title {
+    font-size: 1.25rem;
+    color: var(--accent-secondary);
+    margin-bottom: 0.25rem;
+}
+
+.artist-name {
+    color: var(--text-secondary);
+    font-size: 0.95rem;
+}
+
+.song-id-badge {
+    font-size: 0.75rem;
+    background: var(--bg-secondary);
+    padding: 0.25rem 0.6rem;
+    border-radius: 4px;
+    color: var(--text-secondary);
+    font-family: monospace;
+}
+
+.song-meta-grid {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 1.25rem;
+}
+
+@media (max-width: 480px) {
+    .song-meta-grid {
+        grid-template-columns: 1fr;
+    }
+}
+
+.meta-item {
+    display: flex;
+    align-items: center;
+    gap: 0.75rem;
+}
+
+.meta-icon {
+    color: var(--accent-primary);
+    opacity: 0.8;
+}
+
+.meta-content {
+    display: flex;
+    flex-direction: column;
+}
+
+.meta-label {
+    font-size: 0.7rem;
+    text-transform: uppercase;
+    color: var(--text-secondary);
+    letter-spacing: 0.05em;
+    margin-bottom: 0.1rem;
+}
+
+.meta-value {
+    font-weight: 600;
+    font-size: 1rem;
+}
